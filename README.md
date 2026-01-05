@@ -1,4 +1,4 @@
-# Fashion Collection Landing Page
+# Landing Page
 
 A responsive and visually appealing landing page showcasing fashion collections, including new arrivals, featured products, and newsletter subscription sections.
 
